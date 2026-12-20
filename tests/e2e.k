@@ -11,5 +11,8 @@ fn main() {
 
     let eq = editor_diff::align_lines(4, 4, 1);
     assert(eq.ok && eq.visual_rows == 5 && eq.left_fillers == 0 && eq.right_fillers == 0);
+    assert(editor_diff::diff_diagnostic(0) == "ok");
+    assert(editor_diff::diff_diagnostic(1) == "negative_hunk_lines");
+    assert(editor_diff::diff_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
