@@ -1,7 +1,7 @@
 namespace editor_diff;
 
 import std;
-import .internal.core;
+import .internal.editor_diff_core;
 
 struct AlignResult {
     ok:            bool = false,
