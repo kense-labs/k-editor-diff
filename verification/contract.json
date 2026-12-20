@@ -1,0 +1,8 @@
+{
+  "scope": "并排代码差异视图行对齐器，计算左右变更块的视觉对齐行数及填充空槽数，保证左右总高度相等。",
+  "domain": "左块行数、右块行数与上下文行数共 48 组并排差异对齐验证。",
+  "mutant": [
+    "    let aligned = if left_lines > right_lines { left_lines } else { right_lines };",
+    "    let aligned = left_lines;"
+  ]
+}
