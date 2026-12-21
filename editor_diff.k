@@ -11,13 +11,13 @@ struct AlignResult {
     right_fillers: i64  = 0,
 }
 
-fn diff_diagnostic(rc: i64) -> const u8[:] {
+inline fn diff_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative_hunk_lines"; }
     return "unknown_error";
 }
 
-fn align_lines(left_lines: i64, right_lines: i64, ctx_lines: i64) -> AlignResult {
+inline fn align_lines(left_lines: i64, right_lines: i64, ctx_lines: i64) -> AlignResult {
     if left_lines < 0 || right_lines < 0 || ctx_lines < 0 {
         return AlignResult { ok: false, rc: 1, .. };
     }
